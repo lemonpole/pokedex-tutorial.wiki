@@ -5,17 +5,22 @@ The idea is to dive into programming. But how?
 - Install Node 18.x
 - Install Git
 - Install VSCode
-- Mobile-first methodology
 
 # Version 0.1
 
 ## (Lesson 1) Bootstrap the Application using [`CRA`](https://create-react-app.dev)
 
+1. Run the `create-react-app` set up utility.
+
 ```bash
 npx create-react-app . --template typescript
 ```
 
+2. Clean up the project by removing extraneous files which are unnecessary for this tutorial.
+
 ## (Lesson 2) Configure [Prettier](https://prettier.io/)
+
+- TBD
 
 # Version 1.0
 
