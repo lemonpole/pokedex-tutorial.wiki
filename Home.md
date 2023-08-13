@@ -9,13 +9,13 @@ The idea is to dive into programming. But how?
 
 # Version 0.1
 
-- Bootstrap the application using [`create-react-app`](https://create-react-app.dev/docs/adding-typescript/)
+## (Lesson 1) Bootstrap the Application using [`CRA`](https://create-react-app.dev)
+
 ```bash
 npx create-react-app . --template typescript
 ```
 
-- Configure [Prettier](https://prettier.io/)
-
+## (Lesson 2) Configure [Prettier](https://prettier.io/)
 
 # Version 1.0
 
