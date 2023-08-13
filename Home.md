@@ -2,11 +2,21 @@
 
 The idea is to dive into programming. But how?
 
-# Setting Up
+# Getting Started
 
 - [Install Node 18.x](https://github.com/nvm-sh/nvm)
 - [Install Git](https://git-scm.com/)
 - [Install VSCode](https://code.visualstudio.com/)
+
+## Configuring Prettier
+
+This project uses [`Prettier`](https://prettier.io/), an opinionated code formatter, to enforce a consistent coding style.
+
+There is a Visual Studio Code extension that enables auto-formatting whenever making changes to a file.
+
+- [Installation](https://github.com/prettier/prettier-vscode#installation)
+- [Set as Default Formatter](https://github.com/prettier/prettier-vscode#default-formatter)
+- [Enable Format on Save](https://github.com/prettier/prettier-vscode#format-on-save)
 
 # Version 1.0
 
