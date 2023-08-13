@@ -2,9 +2,11 @@
 
 The idea is to dive into programming. But how?
 
-- Install Node 18.x
-- Install Git
-- Install VSCode
+# Setting Up
+
+- [Install Node 18.x](https://github.com/nvm-sh/nvm)
+- [Install Git](https://git-scm.com/)
+- [Install VSCode](https://code.visualstudio.com/)
 
 # Version 1.0
 
