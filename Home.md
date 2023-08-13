@@ -2,8 +2,6 @@
 
 The idea is to dive into programming. But how?
 
-# Pre-reqs and Overview
-
 - Install Node 18.x
 - Install Git
 - Install VSCode
