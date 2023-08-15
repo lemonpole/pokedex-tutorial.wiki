@@ -1,67 +1,95 @@
-# Overview
+# Version 1.0
 
-> 📝 **NOTE**: Although not a requirement, it would be useful to have some very basic knowledge of HTML, CSS, and JavaScript before starting this tutorial.
+## (Lesson 1) Display Umbreon Pokedex
 
-Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using [React](https://react.dev/).
+- Fetch umbreon from the API
+- Show a loading indicator while it's downloading
+- Show Pokedex entry (name and sprite)
 
-# Development Environment
 
-Install the following tools to set up your development environment.
+## (Lesson 2) Display Random Pokemon (1st Gen) Pokedex
 
-- [Install Git](https://git-scm.com/)
-    - If you are on Windows, use [GitBash](https://gitforwindows.org/) instead.
-- [Install NodeJS `18.x`](https://github.com/nvm-sh/nvm#intro) (using `nvm`)
-    - If you are on Windows, run the [installation steps](https://github.com/nvm-sh/nvm#installing-and-updating) using [GitBash](https://gitforwindows.org/).
-- [Install VSCode](https://code.visualstudio.com/)
+- Lesson 4: Generate a random id between 1-150 for first Gen Pokemon
+- Lesson 5: Fetch that chosen id's pokedex information
+```js
+import { random } from 'lodash';
+import { useQuery } from '@apollo/client';
+import { PokemonDocument } from './graphql/generated/graphql';
 
-# Project Set Up
+/**
+ * The Pokémon to randomly pull.
+ *
+ * @constant
+ */
+const POKEMON_ID = random(1, 150);
 
-Download the starter code using Git and install the [project's dependencies](https://docs.npmjs.com/using-npm-packages-in-your-projects).
+/**
+ * Exports this module.
+ *
+ * @exports
+ */
+export default function App() {
+  const { loading, data: pokemon } = useQuery(PokemonDocument, {
+    variables: { id: POKEMON_ID },
+  });
 
-```bash
-git clone https://github.com/lemonpole/pokedex-tutorial.git --branch v1.0.0
-cd pokedex-tutorial
-npm install
+  if (loading || !pokemon) {
+    return <div>Loading...</div>;
+  }
+
+  return (
+    <div>
+      <h1>{pokemon.pokemon_v2_pokemon_by_pk?.name}</h1>
+    </div>
+  );
+}
 ```
 
-# Configuring Prettier
+# Version 2.0
 
-This project uses [`Prettier`](https://prettier.io/), an opinionated code formatter, to enforce a consistent coding style.
+## (Lesson 1) Sprucen up the design
 
-There is a Visual Studio Code extension that enables auto-formatting whenever making changes to a file.
+- Give it a background color or background image.
+- Wrap the content in a "Card"-like component.
 
-- [Installation](https://github.com/prettier/prettier-vscode#installation)
-- [Set as Default Formatter](https://github.com/prettier/prettier-vscode#default-formatter)
-- [Enable Format on Save](https://github.com/prettier/prettier-vscode#format-on-save)
 
-# Introducing your Toolkit
+## (Lesson 2) Show the pokemon's picture
 
-Before diving into the code, let's walk you through some of the project dependencies that were installed during [Project Set Up](./#project-set-up).
+- Show the pokemon image from the official pokedex page. (leftpad nums. e.g.: 001, 002, etc)
+- Add a header and give it a background color. Add optional things like shadow, font color, etc.
 
-Think of these as your "toolkit" that will help you along the way when building your Pokédex.
 
-## React
+## (Lesson 3) Add a "Reload" button
 
-[React](https://react.dev/) enables you to use HTML and CSS directly in your JavaScript code and is the foundation on which your Pokédex will be built upon.
+- Make it look pretty
 
-React is made up of _components_. A component is a piece of the UI (user interface) that has its own logic and appearance. A component can be as small as a button, or as large as an entire page.
 
-## TypeScript
+# Version 3.0
 
-[TypeScript](https://www.typescriptlang.org/) adds additional syntax to JavaScript to support a tighter integration with your editor.
+## (Lesson 1) Show loading spinner
 
-This nifty tool will help you catch errors _before_ running any code.
+- Create our own `<PokedexEntry />` component and transform the data coming in from several api endpoints into one the view recognizes and renders.
+- Consider that there several different async actions going off while gathering the pokemon's pokedex entry. Things like its evolution chain, portrait image, and sprites.
+- Wait for *all* to complete and then show the view.
+- While data is being gathered show a neat little loading icon.
 
-Additionally, [via its VSCode integration](https://code.visualstudio.com/docs/languages/typescript#_intellisense) it even provides intelligent code completion, hover information, and signature help so that you can write code more quickly and correctly.
 
-## GraphQL
+## (Lesson 2) Disable button while loading
 
-[GraphQL](https://graphql.org/) and [Apollo](https://www.apollographql.com/docs/react/) will be used to send requests to the Pokémon API.
+- In order for the parent component to know when the pokedex is done "loading" it can pass in a "onLoadingChange" prop.
 
-Using these two tools is how you will fetch the actual Pokémon data that drives your Pokédex.
 
-## Lodash
+# Version 4.0
 
-[Lodash](https://lodash.com/) provides a collection of useful helpers and utilities to make JavaScript easier by taking the hassle out of working with arrays, numbers, objects, strings, etc.
+## (Lesson 1) Show Pokedex entry details
 
-For example, you'll be using Lodash's `random` function to fetch a random Pokémon from the API.
+- Show sprites from evolution line with names underneath
+- Weaknesses and strengths
+- Change favicon to current pokemon's sprite
+
+
+## (Lesson 2) Progressive loading
+
+- Replace the loading icon with a recent web trend: progressive loading!
+- Show placeholders for what the final view will look like. Then load things as they come in.
+- Ease the user into the app instead of the jarring transition from a loading state to a completed state.
