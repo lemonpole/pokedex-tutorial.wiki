@@ -2,7 +2,7 @@
 
 Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using [React](https://react.dev/).
 
-Although, not a requirement, it would be beneficial to have some very basic knowledge of HTML, CSS, and JavaScript before starting this tutorial.
+Although not a requirement, it would be beneficial to have some very basic knowledge of HTML, CSS, and JavaScript before starting this tutorial.
 
 # Development Environment
 
