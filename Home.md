@@ -22,15 +22,6 @@ cd pokedex-tutorial
 npm install
 ```
 
-Let's walk through some of the dependencies that got installed:
-
-- [ReactJS](https://react.dev/)
-    - Create HTML components directly in JavaScript.
-- [Typescript](https://www.typescriptlang.org/)
-    - Adds additional syntax to JavaScript to support a tighter integration with your editor.
-- [GraphQL](https://graphql.org/)/[URQL](https://formidable.com/open-source/urql/docs/)
-    - Sends requests to the Pokémon API.
-
 # Configuring Prettier
 
 This project uses [`Prettier`](https://prettier.io/), an opinionated code formatter, to enforce a consistent coding style.
@@ -40,3 +31,14 @@ There is a Visual Studio Code extension that enables auto-formatting whenever ma
 - [Installation](https://github.com/prettier/prettier-vscode#installation)
 - [Set as Default Formatter](https://github.com/prettier/prettier-vscode#default-formatter)
 - [Enable Format on Save](https://github.com/prettier/prettier-vscode#format-on-save)
+
+# Project Introduction
+
+Let's walk through some of the dependencies that got installed when setting up your project:
+
+- [ReactJS](https://react.dev/)
+    - Create HTML components directly in JavaScript.
+- [Typescript](https://www.typescriptlang.org/)
+    - Adds additional syntax to JavaScript to support a tighter integration with your editor.
+- [GraphQL](https://graphql.org/)/[URQL](https://formidable.com/open-source/urql/docs/)
+    - Sends requests to the Pokémon API.
