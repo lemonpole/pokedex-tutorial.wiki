@@ -34,7 +34,7 @@ There is a Visual Studio Code extension that enables auto-formatting whenever ma
 
 # Introducing your Toolkit
 
-Almost ready to start coding away.
+Almost ready to start coding!
 
 Let's walk through some of the dependencies that got installed when setting up your project in the previous step.
 
@@ -42,7 +42,9 @@ Think of these as your "toolkit" that will help you along the way when building 
 
 ## React
 
-First up, is [React](https://react.dev/). It enables you to use HTML and CSS directly in your JavaScript code and is the foundation on which your Pokédex will be built upon.
+First up, is [React](https://react.dev/).
+
+It enables you to use HTML and CSS directly in your JavaScript code and is the foundation on which your Pokédex will be built upon.
 
 React is made up of _components_. A component is a piece of the UI (user interface) that has its own logic and appearance. A component can be as small as a button, or as large as an entire page.
 
