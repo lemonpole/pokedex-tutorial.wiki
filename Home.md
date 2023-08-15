@@ -22,7 +22,7 @@ cd pokedex-tutorial
 npm install
 ```
 
-Let's walk through some of the key dependencies that got installed:
+An explanation of some of the key dependencies that got installed is below:
 
 - [ReactJS](https://react.dev/)
     - Create HTML components directly in JavaScript.
