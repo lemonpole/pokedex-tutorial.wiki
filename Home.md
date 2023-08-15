@@ -1,20 +1,21 @@
 # Overview
 
-Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using [React](https://react.dev/).
+> 📝 **NOTE**: Although not a requirement, it would be useful to have some very basic knowledge of HTML, CSS, and JavaScript before starting this tutorial.
 
-Although not a requirement, it would be beneficial to have some very basic knowledge of HTML, CSS, and JavaScript before starting this tutorial.
+Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using [React](https://react.dev/).
 
 # Development Environment
 
 Install the following tools to set up your development environment:
 
-- [Install NodeJS 18](https://github.com/nvm-sh/nvm) using `nvm`
+- [Install NodeJS `18.x`](https://github.com/nvm-sh/nvm)
+    - `nvm` allows you to quickly install and use different versions of node via the command line.
 - [Install Git](https://git-scm.com/)
 - [Install VSCode](https://code.visualstudio.com/)
 
 # Project Set Up
 
-Next up is downloading the starter code using Git and installing the [project's dependencies](https://docs.npmjs.com/using-npm-packages-in-your-projects).
+Download the starter code using Git and install the [project's dependencies](https://docs.npmjs.com/using-npm-packages-in-your-projects).
 
 ```bash
 git clone https://github.com/lemonpole/pokedex-tutorial.git --branch v1.0.0
@@ -34,17 +35,13 @@ There is a Visual Studio Code extension that enables auto-formatting whenever ma
 
 # Introducing your Toolkit
 
-Almost ready to start coding!
-
-Before we do, let's walk you through some of the project dependencies that got installed when setting up your project.
+Before diving into the code, let's walk you through some of the project dependencies that were installed during [Project Set Up](./#project-set-up).
 
 Think of these as your "toolkit" that will help you along the way when building your Pokédex.
 
 ## React
 
-First up, is [React](https://react.dev/).
-
-It enables you to use HTML and CSS directly in your JavaScript code and is the foundation on which your Pokédex will be built upon.
+[React](https://react.dev/) enables you to use HTML and CSS directly in your JavaScript code and is the foundation on which your Pokédex will be built upon.
 
 React is made up of _components_. A component is a piece of the UI (user interface) that has its own logic and appearance. A component can be as small as a button, or as large as an entire page.
 
