@@ -63,3 +63,5 @@ Using these two tools is how you will fetch the actual Pokémon data that drives
 ## Lodash
 
 [Lodash](https://lodash.com/) provides a collection of useful helpers and utilities to make JavaScript easier by taking the hassle out of working with arrays, numbers, objects, strings, etc.
+
+For example, you'll be using Lodash's `random` function to randomly pull a Pokémon by their id.
