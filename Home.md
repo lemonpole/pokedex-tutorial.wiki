@@ -54,8 +54,12 @@ This nifty tool will help you catch errors _before_ running any code.
 
 Additionally, [via its VSCode integration](https://code.visualstudio.com/docs/languages/typescript#_intellisense) it even provides intelligent code completion, hover information, and signature help so that you can write code more quickly and correctly.
 
-## GraphQL and URQL
+## GraphQL and Apollo
 
-[GraphQL](https://graphql.org/) and [URQL](https://formidable.com/open-source/urql/docs/) will be used to send requests to the Pokémon API.
+[GraphQL](https://graphql.org/) and [Apollo](https://www.apollographql.com/docs/react/) will be used to send requests to the Pokémon API.
 
 Using these two tools is how you will fetch the actual Pokémon data that drives your Pokédex.
+
+## Lodash
+
+[Lodash](https://lodash.com/) provides a collection of useful helpers and utilities to make JavaScript easier by taking the hassle out of working with arrays, numbers, objects, strings, etc.
