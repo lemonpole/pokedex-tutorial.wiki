@@ -4,9 +4,21 @@ The idea is to dive into programming. But how?
 
 # Getting Started
 
-- [Install Node 18.x](https://github.com/nvm-sh/nvm)
+## Development Environment
+
+Before diving into the code, the following tools must be installed to set up the development environment:
+
+- [Install Node 18.x](https://github.com/nvm-sh/nvm) (using `nvm`)
 - [Install Git](https://git-scm.com/)
 - [Install VSCode](https://code.visualstudio.com/)
+
+## Clone the Repository
+
+Start by cloning the repository at the starting point.
+
+```bash
+git clone https://github.com/lemonpole/pokedex-tutorial.git --branch v1.0.0
+```
 
 ## Configuring Prettier
 
