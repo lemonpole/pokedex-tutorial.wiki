@@ -28,7 +28,7 @@ Let's walk through some of the key dependencies that got installed:
     - Create HTML components directly in JavaScript.
 - [Typescript](https://www.typescriptlang.org/)
     - Adds additional syntax to JavaScript to support a tighter integration with your editor.
-- [GraphQL](https://graphql.org/)
+- [GraphQL](https://graphql.org/)/[URQL](https://formidable.com/open-source/urql/docs/)
     - Sends requests to the Pokémon API.
 
 ## Configuring Prettier
