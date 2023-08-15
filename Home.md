@@ -6,12 +6,11 @@ Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using [React](http
 
 # Development Environment
 
-Install the following tools to set up your development environment:
+Install the following tools to set up your development environment.
 
 - [Install Git](https://git-scm.com/)
     - If you are on Windows, use [GitBash](https://gitforwindows.org/) instead.
 - [Install NodeJS `18.x`](https://github.com/nvm-sh/nvm#intro) (using `nvm`)
-    - Allows you to quickly install and use different versions of node via the command line.
     - If you are on Windows, run the [installation steps](https://github.com/nvm-sh/nvm#installing-and-updating) using [GitBash](https://gitforwindows.org/).
 - [Install VSCode](https://code.visualstudio.com/)
 
