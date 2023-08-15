@@ -1,6 +1,6 @@
 # Overview
 
-The idea is to dive into programming. But how?
+Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using ReactJS.
 
 # Getting Started
 
