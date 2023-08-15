@@ -2,9 +2,7 @@
 
 Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using ReactJS.
 
-# Getting Started
-
-## Development Environment
+# Development Environment
 
 Before diving into the code, the following tools must be installed to set up your development environment:
 
@@ -12,7 +10,7 @@ Before diving into the code, the following tools must be installed to set up you
 - [Install Git](https://git-scm.com/)
 - [Install VSCode](https://code.visualstudio.com/)
 
-## Project Set Up
+# Project Set Up
 
 Next up is cloning the repository and installing project dependencies.
 
@@ -31,7 +29,7 @@ An explanation of some of the key dependencies that got installed is below:
 - [GraphQL](https://graphql.org/)/[URQL](https://formidable.com/open-source/urql/docs/)
     - Sends requests to the Pokémon API.
 
-## Configuring Prettier
+# Configuring Prettier
 
 This project uses [`Prettier`](https://prettier.io/), an opinionated code formatter, to enforce a consistent coding style.
 
