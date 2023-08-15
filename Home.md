@@ -14,7 +14,7 @@ Before diving into the code, the following tools must be installed in order to s
 
 # Project Set Up
 
-Next up is cloning the repository and installing project dependencies.
+Next up is downloading the starter code using Git and installing the [project's dependencies](https://docs.npmjs.com/using-npm-packages-in-your-projects).
 
 ```bash
 git clone https://github.com/lemonpole/pokedex-tutorial.git --branch v1.0.0
@@ -22,7 +22,7 @@ cd pokedex-tutorial
 npm install
 ```
 
-## Configuring Prettier
+# Configuring Prettier
 
 This project uses [`Prettier`](https://prettier.io/), an opinionated code formatter, to enforce a consistent coding style.
 
@@ -32,9 +32,13 @@ There is a Visual Studio Code extension that enables auto-formatting whenever ma
 - [Set as Default Formatter](https://github.com/prettier/prettier-vscode#default-formatter)
 - [Enable Format on Save](https://github.com/prettier/prettier-vscode#format-on-save)
 
-# Dependencies Explanation
+# Introducing your Toolkit
 
-Let's walk through some of the dependencies that got installed when setting up your project:
+Almost ready to start coding away.
+
+Let's walk through some of the dependencies that got installed when setting up your project.
+
+Think of these as your "toolkit" that will help you along the way when building your very first Pokédex.
 
 - [ReactJS](https://react.dev/)
     - Create HTML components directly in JavaScript.
