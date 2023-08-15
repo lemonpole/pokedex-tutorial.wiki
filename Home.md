@@ -2,7 +2,7 @@
 
 Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using ReactJS.
 
-This tutorial does not assume any existing knowledge of the tools that used in setting up the project and building the Pokédex. However, it would be beneficial to have some very basic knowledge of HTML, CSS, and Git.
+This tutorial does not assume any existing knowledge of the tools used in setting up the project and building the Pokédex. However, it would be beneficial to have some very basic knowledge of HTML, CSS, and Git.
 
 # Development Environment
 
