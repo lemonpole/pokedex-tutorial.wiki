@@ -2,11 +2,11 @@
 
 Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using ReactJS.
 
-This tutorial does not assume any existing knowledge of the tools used in setting up the project and building the Pokédex. However, it would be beneficial to have some very basic knowledge of HTML, CSS, and Git.
+This tutorial does not assume any existing knowledge of the tools used in setting up the project and building the Pokédex. However, it would be beneficial to have some very basic knowledge of HTML, CSS, and JavaScript.
 
 # Development Environment
 
-Before diving into the code, the following tools must be installed to set up your development environment:
+Before diving into the code, the following tools must be installed in order to set up your development environment:
 
 - [Install Node 18.x](https://github.com/nvm-sh/nvm) (using `nvm`)
 - [Install Git](https://git-scm.com/)
@@ -22,7 +22,7 @@ cd pokedex-tutorial
 npm install
 ```
 
-An explanation of some of the key dependencies that got installed is below:
+Let's walk through some of the dependencies that got installed:
 
 - [ReactJS](https://react.dev/)
     - Create HTML components directly in JavaScript.
