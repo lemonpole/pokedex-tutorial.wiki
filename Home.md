@@ -50,6 +50,8 @@ React apps are made out of _components_. A component is a piece of the UI (user 
 
 [TypeScript](https://www.typescriptlang.org/) adds additional syntax to JavaScript to support a tighter integration with your editor.
 
+This tool will help you catch errors _before_ running any code and [via its VSCode integration](https://code.visualstudio.com/docs/languages/typescript#_intellisense) even providesintelligent code completion, hover information, and signature help so that you can write code more quickly and correctly.
+
 ## GraphQL and URQL
 
 [GraphQL](https://graphql.org/) and [URQL](https://formidable.com/open-source/urql/docs/) will allow you to send requests to the Pokémon API.
