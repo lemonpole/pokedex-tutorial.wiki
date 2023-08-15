@@ -2,7 +2,7 @@
 
 Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using [React](https://react.dev/).
 
-This tutorial does not assume any existing knowledge of the tools used in setting up the project and building the Pokédex. However, it would be beneficial to have some very basic knowledge of HTML, CSS, and JavaScript.
+Although, not a requirement, it would be beneficial to have some very basic knowledge of HTML, CSS, and JavaScript before starting this tutorial.
 
 # Development Environment
 
@@ -36,9 +36,9 @@ There is a Visual Studio Code extension that enables auto-formatting whenever ma
 
 Almost ready to start coding away.
 
-Let's walk through some of the dependencies that got installed when setting up your project.
+Let's walk through some of the dependencies that got installed when setting up your project in the previous step.
 
-Think of these as your "toolkit" that will help you along the way when building your very first Pokédex.
+Think of these as your "toolkit" that will help you along the way when building your Pokédex.
 
 ## React
 
@@ -50,10 +50,12 @@ React is made up of _components_. A component is a piece of the UI (user interfa
 
 [TypeScript](https://www.typescriptlang.org/) adds additional syntax to JavaScript to support a tighter integration with your editor.
 
-This nifty tool will help you catch errors _before_ running any code and [via its VSCode integration](https://code.visualstudio.com/docs/languages/typescript#_intellisense) even provides intelligent code completion, hover information, and signature help so that you can write code more quickly and correctly.
+This nifty tool will help you catch errors _before_ running any code.
+
+Additionally, [via its VSCode integration](https://code.visualstudio.com/docs/languages/typescript#_intellisense) it even provides intelligent code completion, hover information, and signature help so that you can write code more quickly and correctly.
 
 ## GraphQL and URQL
 
-[GraphQL](https://graphql.org/) and [URQL](https://formidable.com/open-source/urql/docs/) will allow you to send requests to the Pokémon API.
+[GraphQL](https://graphql.org/) and [URQL](https://formidable.com/open-source/urql/docs/) will be used to send requests to the Pokémon API.
 
-Using this tool is how you will fetch the actual Pokémon data that drives your Pokédex.
+Using these two tools is how you will fetch the actual Pokémon data that drives your Pokédex.
