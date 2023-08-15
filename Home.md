@@ -2,9 +2,6 @@
 
 > 📝 **NOTE**: Although not a requirement, it would be useful to have some very basic knowledge of HTML, CSS, and JavaScript before starting this tutorial.
 
-> [!NOTE]
-> Although not a requirement, it would be useful to have some very basic knowledge of HTML, CSS, and JavaScript before starting this tutorial.
-
 Build a simple [Pokédex](https://www.pokemon.com/us/pokedex) using [React](https://react.dev/).
 
 # Development Environment
