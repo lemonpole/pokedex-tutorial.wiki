@@ -54,7 +54,7 @@ This nifty tool will help you catch errors _before_ running any code.
 
 Additionally, [via its VSCode integration](https://code.visualstudio.com/docs/languages/typescript#_intellisense) it even provides intelligent code completion, hover information, and signature help so that you can write code more quickly and correctly.
 
-## GraphQL and Apollo
+## GraphQL
 
 [GraphQL](https://graphql.org/) and [Apollo](https://www.apollographql.com/docs/react/) will be used to send requests to the Pokémon API.
 
