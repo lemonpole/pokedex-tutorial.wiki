@@ -6,9 +6,9 @@ Although not a requirement, it would be beneficial to have some very basic knowl
 
 # Development Environment
 
-Before diving into the code, the following tools must be installed in order to set up your development environment:
+Install the following tools to set up your development environment:
 
-- [Install Node 18.x](https://github.com/nvm-sh/nvm) (using `nvm`)
+- [Install NodeJS 18](https://github.com/nvm-sh/nvm) using `nvm`
 - [Install Git](https://git-scm.com/)
 - [Install VSCode](https://code.visualstudio.com/)
 
@@ -36,7 +36,7 @@ There is a Visual Studio Code extension that enables auto-formatting whenever ma
 
 Almost ready to start coding!
 
-Let's walk through some of the dependencies that got installed when setting up your project in the previous step.
+Before we do, let's walk you through some of the project dependencies that got installed when setting up your project.
 
 Think of these as your "toolkit" that will help you along the way when building your Pokédex.
 
