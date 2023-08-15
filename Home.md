@@ -6,13 +6,13 @@ The idea is to dive into programming. But how?
 
 ## Development Environment
 
-Before diving into the code, the following tools must be installed to set up the development environment:
+Before diving into the code, the following tools must be installed to set up your development environment:
 
 - [Install Node 18.x](https://github.com/nvm-sh/nvm) (using `nvm`)
 - [Install Git](https://git-scm.com/)
 - [Install VSCode](https://code.visualstudio.com/)
 
-## Clone the Repository
+## Project Set Up
 
 Next up is cloning the repository and installing project dependencies.
 
@@ -21,6 +21,15 @@ git clone https://github.com/lemonpole/pokedex-tutorial.git --branch v1.0.0
 cd pokedex-tutorial
 npm install
 ```
+
+Let's walk through some of the key dependencies that got installed:
+
+- [ReactJS](https://react.dev/)
+    - Create HTML components directly in JavaScript.
+- [Typescript](https://www.typescriptlang.org/)
+    - Adds additional syntax to JavaScript to support a tighter integration with your editor.
+- [GraphQL](https://graphql.org/)
+    - Sends requests to the Pokémon API.
 
 ## Configuring Prettier
 
