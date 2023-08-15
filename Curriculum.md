@@ -11,7 +11,39 @@
 
 - Lesson 4: Generate a random id between 1-150 for first Gen Pokemon
 - Lesson 5: Fetch that chosen id's pokedex information
+```js
+import { random } from 'lodash';
+import { useQuery } from '@apollo/client';
+import { PokemonDocument } from './graphql/generated/graphql';
 
+/**
+ * The Pokémon to randomly pull.
+ *
+ * @constant
+ */
+const POKEMON_ID = random(1, 150);
+
+/**
+ * Exports this module.
+ *
+ * @exports
+ */
+export default function App() {
+  const { loading, data: pokemon } = useQuery(PokemonDocument, {
+    variables: { id: POKEMON_ID },
+  });
+
+  if (loading || !pokemon) {
+    return <div>Loading...</div>;
+  }
+
+  return (
+    <div>
+      <h1>{pokemon.pokemon_v2_pokemon_by_pk?.name}</h1>
+    </div>
+  );
+}
+```
 
 # Version 2.0
 
