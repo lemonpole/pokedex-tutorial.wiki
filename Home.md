@@ -56,4 +56,4 @@ This tool will help you catch errors _before_ running any code and [via its VSCo
 
 [GraphQL](https://graphql.org/) and [URQL](https://formidable.com/open-source/urql/docs/) will allow you to send requests to the Pokémon API.
 
-This is what will allow you to get the actual Pokédex data that ReactJS will display as React Components.
+Using this tool is how you will fetch the actual Pokémon data that drives your Pokédex.
