@@ -40,9 +40,18 @@ Let's walk through some of the dependencies that got installed when setting up y
 
 Think of these as your "toolkit" that will help you along the way when building your very first Pokédex.
 
-- [ReactJS](https://react.dev/)
-    - Create HTML components directly in JavaScript.
-- [Typescript](https://www.typescriptlang.org/)
-    - Adds additional syntax to JavaScript to support a tighter integration with your editor.
-- [GraphQL](https://graphql.org/)/[URQL](https://formidable.com/open-source/urql/docs/)
-    - Sends requests to the Pokémon API.
+## ReactJS
+
+First up, is [ReactJS](https://react.dev/). This nifty tool will allow you to use HTML directly in your JavaScript code and is the foundation on which your Pokédex will be built upon.
+
+React apps are made out of _components_. A component is a piece of the UI (user interface) that has its own logic and appearance. A component can be as small as a button, or as large as an entire page.
+
+## TypeScript
+
+[TypeScript](https://www.typescriptlang.org/) adds additional syntax to JavaScript to support a tighter integration with your editor.
+
+## GraphQL and URQL
+
+[GraphQL](https://graphql.org/) and [URQL](https://formidable.com/open-source/urql/docs/) will allow you to send requests to the Pokémon API.
+
+This is what will allow you to get the actual Pokédex data that ReactJS will display as React Components.
