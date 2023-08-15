@@ -14,10 +14,12 @@ Before diving into the code, the following tools must be installed to set up the
 
 ## Clone the Repository
 
-Start by cloning the repository at the starting point.
+Next up is cloning the repository and installing project dependencies.
 
 ```bash
 git clone https://github.com/lemonpole/pokedex-tutorial.git --branch v1.0.0
+cd pokedex-tutorial
+npm install
 ```
 
 ## Configuring Prettier
